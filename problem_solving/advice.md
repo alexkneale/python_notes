@@ -1,0 +1,3 @@
+How to Practice These Effectively for Desk Quant Interviews
+Follow the Dependency Order: Work through Files 01 → 02 → 03 → 07 → 04 → 08 → 05 → 06 over 3–4 weeks, solving 4–5 Medium problems per file on NeetCode 150 before moving to the next file.
+Bridge to C++ Early: As you start the Baruch Financial Engineering C++ certificate, translate 05_heaps_and_order_books.py (std::priority_queue / std::map price levels) and 06_graphs_bfs_dfs_dijkstra.py into modern C++20—London Desk Quant interviewers frequently ask you to discuss memory locality and O(log M) price-level trees vs. flat hash maps after you solve the algorithmic prompt in Python.
